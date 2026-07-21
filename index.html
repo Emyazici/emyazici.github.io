@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,17 +8,20 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>">
 </head>
 <body>
+    <div class="bg-aurora"></div>
+    <div class="bg-grid"></div>
+
     <!-- Navigation Menu -->
     <nav class="navbar">
         <div class="nav-container">
-            <div class="logo">
-                <i class="fas fa-code"></i>
-                <span>EY</span>
-            </div>
+            <a href="#home" class="logo">
+                <span class="logo-mark">EY</span>
+                <span>Emre Yazici</span>
+            </a>
             <ul class="nav-menu">
                 <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i> Home</a></li>
                 <li><a href="#about" class="nav-link"><i class="fas fa-user"></i> About</a></li>
@@ -28,10 +31,10 @@
                 <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
             </ul>
             <div class="nav-actions">
-                <button class="theme-toggle" id="themeToggle">
-                    <i class="fas fa-moon"></i>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-sun"></i>
                 </button>
-                <button class="mobile-menu-toggle">
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
                     <i class="fas fa-bars"></i>
                 </button>
             </div>
@@ -42,22 +45,16 @@
     <main class="main-content">
         <div class="container">
             <!-- Home Section -->
-            <section id="home" class="animate-on-scroll">
-                <div class="hero-background">
-                    <div class="floating-shapes">
-                        <div class="shape shape-1"></div>
-                        <div class="shape shape-2"></div>
-                        <div class="shape shape-3"></div>
-                    </div>
-                </div>
-                <p class="welcome-text">Welcome to My Portfolio</p>
+            <section id="home">
+                <span class="hero-badge"><span class="dot"></span> Available for opportunities</span>
+                <p class="welcome-text" style="display:none">Welcome to My Portfolio</p>
                 <h1 class="typewriter">Emre Yazici</h1>
                 <p class="subtitle">Computer Engineering Student</p>
                 <p class="university">
                     <i class="fas fa-university"></i>
-                    Fatih Sultan Mehmet University - 3rd Year
+                    Fatih Sultan Mehmet University &mdash; 4th Year
                 </p>
-                
+
                 <div class="hero-actions">
                     <a href="#projects" class="btn btn-primary">
                         <i class="fas fa-eye"></i>
@@ -68,64 +65,64 @@
                         Get In Touch
                     </a>
                 </div>
-                
+
                 <div class="info-cards">
                     <div class="info-card animate-on-scroll" data-delay="0.1">
                         <div class="info-card-icon">
                             <i class="fas fa-graduation-cap"></i>
                         </div>
                         <h3>Education</h3>
-                        <p>3rd Year Computer Engineering Student</p>
+                        <p>4th Year Computer Engineering Student</p>
                     </div>
                     <div class="info-card animate-on-scroll" data-delay="0.2">
                         <div class="info-card-icon">
                             <i class="fas fa-briefcase"></i>
                         </div>
                         <h3>Experience</h3>
-                        <p>Intern at AktifTech</p>
+                        <p>Backend Intern @ DİAS Teknoloji</p>
                     </div>
                     <div class="info-card animate-on-scroll" data-delay="0.3">
                         <div class="info-card-icon">
                             <i class="fas fa-rocket"></i>
                         </div>
                         <h3>Projects</h3>
-                        <p>9+ Completed Projects</p>
+                        <p>9 Completed Projects</p>
                     </div>
                     <div class="info-card animate-on-scroll" data-delay="0.4">
                         <div class="info-card-icon">
                             <i class="fas fa-bolt"></i>
                         </div>
                         <h3>Focus</h3>
-                        <p>Software Development & Data Structures</p>
+                        <p>.NET Backend & Clean Architecture</p>
                     </div>
                 </div>
             </section>
 
             <!-- About Section -->
-            <section id="about" class="section animate-on-scroll">
+            <section id="about" class="section">
                 <div class="section-header">
                     <h2><i class="fas fa-user"></i> About Me</h2>
                     <div class="section-divider"></div>
                 </div>
                 <div class="about-content">
                     <div class="about-text">
-                        <p>I'm a passionate Computer Engineering student in my third year at Fatih Sultan Mehmet University. I specialize in building full-stack applications using C# .NET and ASP.NET MVC, with a strong foundation in object-oriented programming and software architecture patterns like N-Layer design.</p>
-                        
-                        <p>I recently completed my internship at AktifTech, where I gained valuable professional experience in enterprise software development. My project portfolio spans multiple domains: from machine learning implementations using Python and scikit-learn, to interactive Java applications with advanced data structures, and modern web solutions with HTML/CSS/JavaScript.</p>
-                        
-                        <p>Currently exploring machine learning and AI technologies while continuously expanding my expertise in .NET ecosystem and modern web development. I'm passionate about writing clean, maintainable code and implementing best practices in software architecture.</p>
+                        <p>I'm a 4th-year Computer Engineering student at Fatih Sultan Mehmet University, focused on backend development in the .NET ecosystem. I build ASP.NET Core Web API and MVC applications following Clean Architecture, Domain-Driven Design, and CQRS, with a strong foundation in object-oriented programming and layered software design.</p>
+
+                        <p>I'm currently a Backend Development Intern at DİAS Teknoloji, working hands-on with ASP.NET Core, after previously interning at AktifTech where I gained my first professional experience in enterprise software development. My project portfolio spans multiple domains: from DDD-driven backend systems in C#, to machine learning implementations in Python, to interactive Java applications with advanced data structures.</p>
+
+                        <p>Currently deepening my expertise in Clean Architecture, CQRS, and API design patterns while continuing to explore machine learning. I'm passionate about writing clean, maintainable code and applying solid software architecture principles in real projects.</p>
                     </div>
                     <div class="about-stats">
-                        <div class="stat-item">
-                            <div class="stat-number" data-count="3">0</div>
+                        <div class="stat-item animate-on-scroll" data-delay="0.1">
+                            <div class="stat-number" data-count="4">0</div>
                             <div class="stat-label">Years of Study</div>
                         </div>
-                        <div class="stat-item">
+                        <div class="stat-item animate-on-scroll" data-delay="0.2">
                             <div class="stat-number" data-count="9">0</div>
                             <div class="stat-label">Projects Completed</div>
                         </div>
-                        <div class="stat-item">
-                            <div class="stat-number" data-count="10">0</div>
+                        <div class="stat-item animate-on-scroll" data-delay="0.3">
+                            <div class="stat-number" data-count="20">0</div>
                             <div class="stat-label">Technologies</div>
                         </div>
                     </div>
@@ -134,21 +131,46 @@
 
             <!-- Experience Section -->
             <section id="experience" class="section">
-                <h2>Professional Experience</h2>
-                <div class="experience-card">
-                    <div class="experience-header">
-                        <div>
-                            <h3 class="experience-title">Software Development Intern</h3>
-                            <p class="experience-company">AktifTech</p>
+                <div class="section-header">
+                    <h2><i class="fas fa-briefcase"></i> Professional Experience</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="experience-list">
+                    <div class="experience-card">
+                        <div class="experience-icon">
+                            <i class="fas fa-server"></i>
                         </div>
-                        <p class="experience-date">Completed</p>
+                        <div>
+                            <div class="experience-header">
+                                <div>
+                                    <h3 class="experience-title">ASP.NET Backend Intern</h3>
+                                    <p class="experience-company">DİAS Teknoloji</p>
+                                </div>
+                                <p class="experience-date">Jul 2026 &ndash; Aug 2026 &middot; In Progress</p>
+                            </div>
+                            <p>Working as a backend development intern building and maintaining ASP.NET Core services. Contributing to RESTful API endpoints, Entity Framework Core data access, and applying layered/Clean Architecture design principles in a real production codebase.</p>
+                        </div>
                     </div>
-                    <p>Gained hands-on experience in software development, worked with modern technologies and contributed to real-world projects. Developed skills in professional software development practices, collaborative team environments, and industry-standard development workflows.</p>
+                    <div class="experience-card">
+                        <div class="experience-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div>
+                            <div class="experience-header">
+                                <div>
+                                    <h3 class="experience-title">Software Development Intern</h3>
+                                    <p class="experience-company">AktifTech</p>
+                                </div>
+                                <p class="experience-date">Completed</p>
+                            </div>
+                            <p>Gained hands-on experience in software development, worked with modern technologies and contributed to real-world projects. Developed skills in professional software development practices, collaborative team environments, and industry-standard development workflows.</p>
+                        </div>
+                    </div>
                 </div>
             </section>
 
             <!-- Projects Section -->
-            <section id="projects" class="section animate-on-scroll">
+            <section id="projects" class="section">
                 <div class="section-header">
                     <h2><i class="fas fa-laptop-code"></i> Featured Projects</h2>
                     <div class="section-divider"></div>
@@ -162,195 +184,177 @@
                     <button class="filter-btn" data-filter="game">Game</button>
                 </div>
                 <div class="projects-grid">
-                    <div class="project-card animate-on-scroll" data-category="java game" data-delay="0.1">
-                        <div class="project-image">
-                            <i class="fas fa-gamepad project-icon"></i>
+                    <div class="project-card animate-on-scroll" data-category="csharp" data-delay="0.1">
+                        <div class="project-header">
+                            <div class="project-title-group">
+                                <div class="project-icon"><i class="fas fa-book"></i></div>
+                                <h3 class="project-title">LibraryApp &mdash; Clean Architecture & DDD</h3>
+                            </div>
+                            <a href="https://github.com/Emyazici/LibraryApp" class="project-github" target="_blank" aria-label="View on GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
                         </div>
-                        <div class="project-content">
-                            <div class="project-header">
-                                <div>
-                                    <h3 class="project-title">Treasure Hunter Game</h3>
-                                </div>
-                                <a href="https://github.com/Emyazici/Treasure-Hunter-Game" class="project-github" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                    <span>GitHub</span>
-                                </a>
-                            </div>
-                            <p class="project-description">A strategic game implementing Singly Linked List and Binary Search Tree for efficient board and score management. Features dynamic gameplay with optimized data structure usage for performance.</p>
-                            <div class="project-tech-stack">
-                                <span class="project-tech">Java</span>
-                                <span class="project-tech">Data Structures</span>
-                                <span class="project-tech">Algorithms</span>
-                            </div>
+                        <p class="project-description">A library management backend built with .NET 8 following Clean Architecture, Domain-Driven Design, and CQRS. Implements MediatR command/query handlers behind a logging &rarr; validation &rarr; performance pipeline, FluentValidation, and 95 passing unit tests across the Domain and Application layers.</p>
+                        <div class="project-tech-stack">
+                            <span class="project-tech">.NET 8</span>
+                            <span class="project-tech">Clean Architecture</span>
+                            <span class="project-tech">DDD</span>
+                            <span class="project-tech">CQRS</span>
+                            <span class="project-tech">MediatR</span>
                         </div>
                     </div>
 
-                    <div class="project-card animate-on-scroll" data-category="java" data-delay="0.2">
-                        <div class="project-image">
-                            <i class="fas fa-users project-icon"></i>
+                    <div class="project-card animate-on-scroll" data-category="csharp" data-delay="0.2">
+                        <div class="project-header">
+                            <div class="project-title-group">
+                                <div class="project-icon"><i class="fas fa-film"></i></div>
+                                <h3 class="project-title">Movie Rental &mdash; DDD Practice</h3>
+                            </div>
+                            <a href="https://github.com/Emyazici/DDD-1" class="project-github" target="_blank" aria-label="View on GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
                         </div>
-                        <div class="project-content">
-                            <div class="project-header">
-                                <div>
-                                    <h3 class="project-title">Student Management System</h3>
-                                </div>
-                                <a href="https://github.com/Emyazici/Student-Management-System-Java-Swing---MySQL-" class="project-github" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                    <span>GitHub</span>
-                                </a>
-                            </div>
-                            <p class="project-description">A comprehensive GUI-based desktop application for student registration and record management. Features MySQL database integration with intuitive Java Swing interface.</p>
-                            <div class="project-tech-stack">
-                                <span class="project-tech">Java</span>
-                                <span class="project-tech">MySQL</span>
-                                <span class="project-tech">Swing</span>
-                            </div>
+                        <p class="project-description">A focused Domain-Driven Design exercise modeling a movie rental system in C#: aggregate roots, custom domain exceptions, and domain events dispatched via MediatR for renting, returning, and automatic late-fee calculation.</p>
+                        <div class="project-tech-stack">
+                            <span class="project-tech">C#</span>
+                            <span class="project-tech">DDD</span>
+                            <span class="project-tech">MediatR</span>
+                            <span class="project-tech">Domain Events</span>
                         </div>
                     </div>
 
-                    <div class="project-card animate-on-scroll" data-category="web" data-delay="0.3">
-                        <div class="project-image">
-                            <i class="fas fa-briefcase project-icon"></i>
+                    <div class="project-card animate-on-scroll" data-category="csharp" data-delay="0.3">
+                        <div class="project-header">
+                            <div class="project-title-group">
+                                <div class="project-icon"><i class="fas fa-bed"></i></div>
+                                <h3 class="project-title">Hotel Reservation &mdash; DDD</h3>
+                            </div>
+                            <a href="https://github.com/Emyazici/HotelAppDDD_2" class="project-github" target="_blank" aria-label="View on GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
                         </div>
-                        <div class="project-content">
-                            <div class="project-header">
-                                <div>
-                                    <h3 class="project-title">HR & Document Management System</h3>
-                                </div>
-                                <a href="https://github.com/Emyazici/HRDmSIntegratedSystem" class="project-github" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                    <span>GitHub</span>
-                                </a>
-                            </div>
-                            <p class="project-description">Comprehensive HR and Document Management System integrating employee records, document tracking, and administrative functionalities. Built with modern web technologies.</p>
-                            <div class="project-tech-stack">
-                                <span class="project-tech">C#</span>
-                                <span class="project-tech">ASP.NET MVC</span>
-                                <span class="project-tech">SQL</span>
-                                <span class="project-tech">Web Development</span>
-                            </div>
+                        <p class="project-description">A hotel reservation domain model in .NET 8 built with DDD principles. Room and Reservation aggregates enforce business rules &mdash; capacity limits, availability, check-in/check-out flow &mdash; and raise domain events, backed by 36 unit tests.</p>
+                        <div class="project-tech-stack">
+                            <span class="project-tech">C#</span>
+                            <span class="project-tech">.NET 8</span>
+                            <span class="project-tech">DDD</span>
+                            <span class="project-tech">xUnit</span>
                         </div>
                     </div>
 
-                    <div class="project-card animate-on-scroll" data-category="csharp" data-delay="0.4">
-                        <div class="project-image">
-                            <i class="fas fa-layer-group project-icon"></i>
+                    <div class="project-card animate-on-scroll" data-category="web" data-delay="0.4">
+                        <div class="project-header">
+                            <div class="project-title-group">
+                                <div class="project-icon"><i class="fas fa-briefcase"></i></div>
+                                <h3 class="project-title">HR & Document Management System</h3>
+                            </div>
+                            <a href="https://github.com/Emyazici/HRDmSIntegratedSystem" class="project-github" target="_blank" aria-label="View on GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
                         </div>
-                        <div class="project-content">
-                            <div class="project-header">
-                                <div>
-                                    <h3 class="project-title">N-Layer Shop Example</h3>
-                                </div>
-                                <a href="https://github.com/Emyazici/NLayerShopExample" class="project-github" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                    <span>GitHub</span>
-                                </a>
-                            </div>
-                            <p class="project-description">A comprehensive N-Layer architecture example demonstrating best practices in software design. Implements separation of concerns with business logic, data access, and presentation layers.</p>
-                            <div class="project-tech-stack">
-                                <span class="project-tech">C#</span>
-                                <span class="project-tech">.NET</span>
-                                <span class="project-tech">Architecture</span>
-                            </div>
+                        <p class="project-description">Comprehensive HR and Document Management System integrating employee records, document tracking, and administrative functionalities. Built with modern web technologies.</p>
+                        <div class="project-tech-stack">
+                            <span class="project-tech">C#</span>
+                            <span class="project-tech">ASP.NET MVC</span>
+                            <span class="project-tech">SQL</span>
+                            <span class="project-tech">Web Development</span>
                         </div>
                     </div>
 
-                    <div class="project-card animate-on-scroll" data-category="web" data-delay="0.5">
-                        <div class="project-image">
-                            <i class="fas fa-globe project-icon"></i>
+                    <div class="project-card animate-on-scroll" data-category="csharp" data-delay="0.5">
+                        <div class="project-header">
+                            <div class="project-title-group">
+                                <div class="project-icon"><i class="fas fa-layer-group"></i></div>
+                                <h3 class="project-title">N-Layer Shop Example</h3>
+                            </div>
+                            <a href="https://github.com/Emyazici/NLayerShopExample" class="project-github" target="_blank" aria-label="View on GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
                         </div>
-                        <div class="project-content">
-                            <div class="project-header">
-                                <div>
-                                    <h3 class="project-title">Yazici Palet Web</h3>
-                                </div>
-                                <a href="https://github.com/Emyazici/yazici_palet_web" class="project-github" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                    <span>GitHub</span>
-                                </a>
-                            </div>
-                            <p class="project-description">A modern web-based project showcasing advanced HTML/CSS skills with contemporary design principles, responsive layouts, and interactive elements.</p>
-                            <div class="project-tech-stack">
-                                <span class="project-tech">HTML</span>
-                                <span class="project-tech">CSS</span>
-                                <span class="project-tech">Web Design</span>
-                            </div>
+                        <p class="project-description">A comprehensive N-Layer architecture example demonstrating best practices in software design. Implements separation of concerns with business logic, data access, and presentation layers.</p>
+                        <div class="project-tech-stack">
+                            <span class="project-tech">C#</span>
+                            <span class="project-tech">.NET</span>
+                            <span class="project-tech">Architecture</span>
                         </div>
                     </div>
 
-                    <div class="project-card animate-on-scroll" data-category="csharp" data-delay="0.6">
-                        <div class="project-image">
-                            <i class="fas fa-car project-icon"></i>
+                    <div class="project-card animate-on-scroll" data-category="web" data-delay="0.6">
+                        <div class="project-header">
+                            <div class="project-title-group">
+                                <div class="project-icon"><i class="fas fa-globe"></i></div>
+                                <h3 class="project-title">Yazici Palet Web</h3>
+                            </div>
+                            <a href="https://github.com/Emyazici/yazici_palet_web" class="project-github" target="_blank" aria-label="View on GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
                         </div>
-                        <div class="project-content">
-                            <div class="project-header">
-                                <div>
-                                    <h3 class="project-title">Car Rental MVC</h3>
-                                </div>
-                                <a href="https://github.com/Emyazici/CarRentalMVC" class="project-github" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                    <span>GitHub</span>
-                                </a>
-                            </div>
-                            <p class="project-description">Full-featured car rental system built with ASP.NET MVC architecture. Implements CRUD operations, user authentication, and booking management with clean MVC design patterns.</p>
-                            <div class="project-tech-stack">
-                                <span class="project-tech">C#</span>
-                                <span class="project-tech">ASP.NET MVC</span>
-                                <span class="project-tech">SQL</span>
-                            </div>
+                        <p class="project-description">A modern web-based project showcasing advanced HTML/CSS skills with contemporary design principles, responsive layouts, and interactive elements.</p>
+                        <div class="project-tech-stack">
+                            <span class="project-tech">HTML</span>
+                            <span class="project-tech">CSS</span>
+                            <span class="project-tech">Web Design</span>
                         </div>
                     </div>
 
-                    <div class="project-card animate-on-scroll" data-category="python" data-delay="0.7">
-                        <div class="project-image">
-                            <i class="fas fa-brain project-icon"></i>
+                    <div class="project-card animate-on-scroll" data-category="csharp" data-delay="0.7">
+                        <div class="project-header">
+                            <div class="project-title-group">
+                                <div class="project-icon"><i class="fas fa-car"></i></div>
+                                <h3 class="project-title">Car Rental MVC</h3>
+                            </div>
+                            <a href="https://github.com/Emyazici/CarRentalMVC" class="project-github" target="_blank" aria-label="View on GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
                         </div>
-                        <div class="project-content">
-                            <div class="project-header">
-                                <div>
-                                    <h3 class="project-title">Machine Learning Project</h3>
-                                </div>
-                                <a href="https://github.com/Emyazici/ML_Proje" class="project-github" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                    <span>GitHub</span>
-                                </a>
-                            </div>
-                            <p class="project-description">Comprehensive machine learning project implementing various ML algorithms and techniques. Includes data preprocessing, model training, evaluation, and visualization using Python libraries.</p>
-                            <div class="project-tech-stack">
-                                <span class="project-tech">Python</span>
-                                <span class="project-tech">Machine Learning</span>
-                                <span class="project-tech">Jupyter</span>
-                            </div>
+                        <p class="project-description">Full-featured car rental system built with ASP.NET MVC architecture. Implements CRUD operations, user authentication, and booking management with clean MVC design patterns.</p>
+                        <div class="project-tech-stack">
+                            <span class="project-tech">C#</span>
+                            <span class="project-tech">ASP.NET MVC</span>
+                            <span class="project-tech">SQL</span>
                         </div>
                     </div>
 
                     <div class="project-card animate-on-scroll" data-category="python" data-delay="0.8">
-                        <div class="project-image">
-                            <i class="fas fa-robot project-icon"></i>
+                        <div class="project-header">
+                            <div class="project-title-group">
+                                <div class="project-icon"><i class="fas fa-brain"></i></div>
+                                <h3 class="project-title">Machine Learning Project</h3>
+                            </div>
+                            <a href="https://github.com/Emyazici/ML_Proje" class="project-github" target="_blank" aria-label="View on GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
                         </div>
-                        <div class="project-content">
-                            <div class="project-header">
-                                <div>
-                                    <h3 class="project-title">Machine Learning Homeworks</h3>
-                                </div>
-                                <a href="https://github.com/Emyazici/MakineOgrGirisHomeworks" class="project-github" target="_blank">
-                                    <i class="fab fa-github"></i>
-                                    <span>GitHub</span>
-                                </a>
+                        <p class="project-description">Comprehensive machine learning project implementing various ML algorithms and techniques. Includes data preprocessing, model training, evaluation, and visualization using Python libraries.</p>
+                        <div class="project-tech-stack">
+                            <span class="project-tech">Python</span>
+                            <span class="project-tech">Machine Learning</span>
+                            <span class="project-tech">Jupyter</span>
+                        </div>
+                    </div>
+
+                    <div class="project-card animate-on-scroll" data-category="python" data-delay="0.9">
+                        <div class="project-header">
+                            <div class="project-title-group">
+                                <div class="project-icon"><i class="fas fa-robot"></i></div>
+                                <h3 class="project-title">Machine Learning Homeworks</h3>
                             </div>
-                            <p class="project-description">Collection of machine learning assignments covering fundamental ML concepts, supervised/unsupervised learning, neural networks, and practical applications using scikit-learn and TensorFlow.</p>
-                            <div class="project-tech-stack">
-                                <span class="project-tech">Python</span>
-                                <span class="project-tech">scikit-learn</span>
-                                <span class="project-tech">TensorFlow</span>
-                            </div>
+                            <a href="https://github.com/Emyazici/MakineOgrGirisHomeworks" class="project-github" target="_blank" aria-label="View on GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                        <p class="project-description">Collection of machine learning assignments covering fundamental ML concepts, supervised/unsupervised learning, neural networks, and practical applications using scikit-learn and TensorFlow.</p>
+                        <div class="project-tech-stack">
+                            <span class="project-tech">Python</span>
+                            <span class="project-tech">scikit-learn</span>
+                            <span class="project-tech">TensorFlow</span>
                         </div>
                     </div>
                 </div>
             </section>
 
             <!-- Skills Section -->
-            <section id="skills" class="section animate-on-scroll">
+            <section id="skills" class="section">
                 <div class="section-header">
                     <h2><i class="fas fa-tools"></i> Technical Skills</h2>
                     <div class="section-divider"></div>
@@ -379,9 +383,9 @@
                             <div class="skill-item">
                                 <span class="skill-name">C#</span>
                                 <div class="skill-bar">
-                                    <div class="skill-progress" data-width="80%"></div>
+                                    <div class="skill-progress" data-width="88%"></div>
                                 </div>
-                                <span class="skill-percentage">80%</span>
+                                <span class="skill-percentage">88%</span>
                             </div>
                             <div class="skill-item">
                                 <span class="skill-name">HTML/CSS</span>
@@ -413,17 +417,50 @@
                             <h3>Frameworks & Technologies</h3>
                         </div>
                         <div class="skill-tags">
-                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> .NET</span>
-							<span class="skill-tag"><i class="fas fa-dot-circle"></i> ASP.NET MVC</span>
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> .NET 8</span>
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> ASP.NET Core Web API</span>
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> ASP.NET MVC</span>
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> Entity Framework Core</span>
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> MediatR</span>
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> FluentValidation</span>
                             <span class="skill-tag"><i class="fas fa-dot-circle"></i> Java Swing</span>
-                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> MySQL</span>
                             <span class="skill-tag"><i class="fas fa-dot-circle"></i> scikit-learn</span>
                             <span class="skill-tag"><i class="fas fa-dot-circle"></i> TensorFlow</span>
-                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> Jupyter</span>                            
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> Jupyter</span>
                         </div>
                     </div>
 
                     <div class="skill-category animate-on-scroll" data-delay="0.3">
+                        <div class="skill-category-header">
+                            <i class="fas fa-sitemap"></i>
+                            <h3>Architecture & Design Patterns</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> Clean Architecture</span>
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> Onion Architecture</span>
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> N-Layer Architecture</span>
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> MVC Pattern</span>
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> Domain-Driven Design</span>
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> CQRS</span>
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> Repository Pattern</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category animate-on-scroll" data-delay="0.4">
+                        <div class="skill-category-header">
+                            <i class="fas fa-database"></i>
+                            <h3>Databases & DevOps</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> MSSQL</span>
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> PostgreSQL</span>
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> MySQL</span>
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> Docker</span>
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> Git</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category animate-on-scroll" data-delay="0.5">
                         <div class="skill-category-header">
                             <i class="fas fa-brain"></i>
                             <h3>Core Concepts</h3>
@@ -433,21 +470,20 @@
                             <span class="skill-tag"><i class="fas fa-dot-circle"></i> Algorithms</span>
                             <span class="skill-tag"><i class="fas fa-dot-circle"></i> Object-Oriented Programming</span>
                             <span class="skill-tag"><i class="fas fa-dot-circle"></i> Database Design</span>
-                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> Software Architecture</span>
                         </div>
                     </div>
 
-                    <div class="skill-category animate-on-scroll" data-delay="0.4">
+                    <div class="skill-category animate-on-scroll" data-delay="0.6">
                         <div class="skill-category-header">
                             <i class="fas fa-rocket"></i>
                             <h3>Development Areas</h3>
                         </div>
                         <div class="skill-tags">
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> Backend Development</span>
                             <span class="skill-tag"><i class="fas fa-dot-circle"></i> Machine Learning</span>
-                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> Game Development</span>
-                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> Desktop Applications</span>
                             <span class="skill-tag"><i class="fas fa-dot-circle"></i> Web Development</span>
-                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> Database Management</span>
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> Desktop Applications</span>
+                            <span class="skill-tag"><i class="fas fa-dot-circle"></i> Game Development</span>
                             <span class="skill-tag"><i class="fas fa-dot-circle"></i> System Design</span>
                         </div>
                     </div>
@@ -455,12 +491,12 @@
             </section>
 
             <!-- Contact Section -->
-            <section id="contact" class="section animate-on-scroll">
+            <section id="contact" class="section">
                 <div class="section-header">
                     <h2><i class="fas fa-envelope"></i> Get In Touch</h2>
                     <div class="section-divider"></div>
                 </div>
-                <p>I'm always open to discussing new opportunities, collaborations, or just connecting with fellow developers. Feel free to reach out!</p>
+                <p class="contact-intro">I'm always open to discussing new opportunities, collaborations, or just connecting with fellow developers. Feel free to reach out!</p>
                 <div class="contact-grid">
                     <a href="mailto:emreyazici295@gmail.com" class="contact-item animate-on-scroll" data-delay="0.1">
                         <div class="contact-icon">
@@ -471,7 +507,7 @@
                             <p>emreyazici295@gmail.com</p>
                         </div>
                     </a>
-                    
+
                     <a href="https://linkedin.com/in/emreyazicii" class="contact-item animate-on-scroll" data-delay="0.2" target="_blank">
                         <div class="contact-icon">
                             <i class="fab fa-linkedin"></i>
@@ -481,7 +517,7 @@
                             <p>linkedin.com/in/emreyazicii</p>
                         </div>
                     </a>
-                    
+
                     <a href="https://github.com/Emyazici" class="contact-item animate-on-scroll" data-delay="0.3" target="_blank">
                         <div class="contact-icon">
                             <i class="fab fa-github"></i>
@@ -491,7 +527,7 @@
                             <p>github.com/Emyazici</p>
                         </div>
                     </a>
-                    
+
                     <div class="contact-item animate-on-scroll" data-delay="0.4">
                         <div class="contact-icon">
                             <i class="fas fa-university"></i>
@@ -506,24 +542,35 @@
         </div>
     </main>
 
+    <footer class="site-footer">
+        &copy; 2026 Emre Yazici. Built with HTML, CSS & JavaScript.
+    </footer>
+
     <!-- Scroll to Top Button -->
-    <button class="scroll-to-top" id="scrollToTop">
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
         <i class="fas fa-arrow-up"></i>
     </button>
 
     <script>
-        // Theme Toggle
+        // Theme handling (persisted)
+        const root = document.documentElement;
         const themeToggle = document.getElementById('themeToggle');
-        const body = document.body;
-        
-        themeToggle.addEventListener('click', () => {
-            body.classList.toggle('dark-theme');
+
+        const applyThemeIcon = (theme) => {
             const icon = themeToggle.querySelector('i');
-            if (body.classList.contains('dark-theme')) {
-                icon.className = 'fas fa-sun';
-            } else {
-                icon.className = 'fas fa-moon';
-            }
+            icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+        };
+
+        const savedTheme = localStorage.getItem('theme') ||
+            (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        root.setAttribute('data-theme', savedTheme);
+        applyThemeIcon(savedTheme);
+
+        themeToggle.addEventListener('click', () => {
+            const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            root.setAttribute('data-theme', next);
+            localStorage.setItem('theme', next);
+            applyThemeIcon(next);
         });
 
         // Navigation functionality
@@ -535,8 +582,8 @@
 
         // Active navigation link update
         const updateActiveLink = () => {
-            const sections = document.querySelectorAll('section');
-            const scrollPos = window.scrollY + 100;
+            const sections = document.querySelectorAll('section[id]');
+            const scrollPos = window.scrollY + 120;
 
             sections.forEach(section => {
                 const top = section.offsetTop;
@@ -577,48 +624,75 @@
         // Hide mobile menu on link click
         navLinks.forEach(link => {
             link.addEventListener('click', () => {
-                if (navMenu.classList.contains('active')) {
-                    navMenu.classList.remove('active');
-                }
+                navMenu.classList.remove('active');
             });
         });
-
-        // Scroll animations
-        const animateOnScroll = () => {
-            const elements = document.querySelectorAll('.animate-on-scroll');
-            elements.forEach(element => {
-                const elementTop = element.getBoundingClientRect().top;
-                const elementVisible = 150;
-
-                if (elementTop < window.innerHeight - elementVisible) {
-                    element.classList.add('animated');
-                }
-            });
-        };
 
         // Counter animation
         const animateCounters = () => {
             const counters = document.querySelectorAll('.stat-number');
             counters.forEach(counter => {
                 const target = parseInt(counter.getAttribute('data-count'));
-                const count = parseInt(counter.innerText);
-                const increment = target / 100;
+                let count = 0;
+                const step = Math.max(target / 60, 0.1);
 
-                if (count < target) {
-                    counter.innerText = Math.ceil(count + increment);
-                    setTimeout(() => animateCounters(), 20);
-                }
+                const tick = () => {
+                    count += step;
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count);
+                        requestAnimationFrame(tick);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                tick();
             });
         };
 
         // Skill bars animation
         const animateSkillBars = () => {
-            const skillBars = document.querySelectorAll('.skill-progress');
-            skillBars.forEach(bar => {
-                const width = bar.getAttribute('data-width');
-                bar.style.width = width;
+            document.querySelectorAll('.skill-progress').forEach(bar => {
+                bar.style.width = bar.getAttribute('data-width');
             });
         };
+
+        // Scroll-reveal + one-shot section animations via IntersectionObserver
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animated');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15, rootMargin: '0px 0px -80px 0px' });
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => revealObserver.observe(el));
+
+        const aboutStats = document.querySelector('#about .about-stats');
+        if (aboutStats) {
+            const statsObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        animateCounters();
+                        statsObserver.disconnect();
+                    }
+                });
+            }, { threshold: 0.4 });
+            statsObserver.observe(aboutStats);
+        }
+
+        const skillsSection = document.querySelector('#skills');
+        if (skillsSection) {
+            const skillsObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        animateSkillBars();
+                        skillsObserver.disconnect();
+                    }
+                });
+            }, { threshold: 0.2 });
+            skillsObserver.observe(skillsSection);
+        }
 
         // Project filter functionality
         const filterButtons = document.querySelectorAll('.filter-btn');
@@ -627,16 +701,14 @@
         filterButtons.forEach(button => {
             button.addEventListener('click', () => {
                 const filter = button.getAttribute('data-filter');
-                
-                // Update active filter button
+
                 filterButtons.forEach(btn => btn.classList.remove('active'));
                 button.classList.add('active');
 
-                // Filter projects
                 projectCards.forEach(card => {
                     const categories = card.getAttribute('data-category');
                     if (filter === 'all' || categories.includes(filter)) {
-                        card.style.display = 'block';
+                        card.style.display = 'flex';
                         card.style.animation = 'fadeInUp 0.5s ease forwards';
                     } else {
                         card.style.display = 'none';
@@ -649,7 +721,7 @@
         const typewriter = document.querySelector('.typewriter');
         const text = typewriter.textContent;
         typewriter.textContent = '';
-        
+
         let i = 0;
         const typing = () => {
             if (i < text.length) {
@@ -658,14 +730,19 @@
                 setTimeout(typing, 100);
             }
         };
-        
-        setTimeout(typing, 1000);
 
-        // Scroll to top button functionality
+        setTimeout(typing, 600);
+
+        // Scroll listeners: nav highlight, navbar bg, scroll-to-top visibility
         window.addEventListener('scroll', () => {
             updateActiveLink();
-            animateOnScroll();
-            
+
+            if (window.scrollY > 40) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+
             if (window.scrollY > 300) {
                 scrollToTopBtn.classList.add('visible');
             } else {
@@ -674,26 +751,7 @@
         });
 
         scrollToTopBtn.addEventListener('click', () => {
-            window.scrollTo({
-                top: 0,
-                behavior: 'smooth'
-            });
-        });
-
-        // Navbar background change on scroll
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 50) {
-                navbar.classList.add('scrolled');
-            } else {
-                navbar.classList.remove('scrolled');
-            }
-        });
-
-        // Initialize animations on page load
-        window.addEventListener('load', () => {
-            animateOnScroll();
-            setTimeout(animateCounters, 2000);
-            setTimeout(animateSkillBars, 3000);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
         });
     </script>
 </body>
