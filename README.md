@@ -7,7 +7,7 @@ Modern and responsive personal portfolio website showcasing my projects, skills,
 - Dark/Light theme toggle
 - Interactive animations
 - Project filtering
-- Contact form
+- Contact links
 
 ## 🛠️ Technologies Used
 - HTML5
@@ -17,5 +17,5 @@ Modern and responsive personal portfolio website showcasing my projects, skills,
 - Google Fonts
 
 ## 📱 Live Demo
-[View Portfolio](https://emreyazici.github.io) (GitHub Pages bağlantısı)# emre-yazici-portfolio
+[View Portfolio](https://emyazici.github.io) (GitHub Pages bağlantısı)# emre-yazici-portfolio
 Modern and responsive personal portfolio website showcasing my projects and skills
